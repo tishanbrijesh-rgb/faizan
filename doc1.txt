@@ -1,0 +1,15 @@
+Cybersecurity is crucial in protecting modern digital infrastructure from evolving threats.
+Data protection ensures confidentiality, integrity, and availability of sensitive information.
+Artificial intelligence is rapidly transforming industries across the globe.
+Machine learning algorithms are widely used to detect anomalies in network traffic.
+Public WiFi networks are often insecure and expose users to potential cyber attacks.
+Encryption techniques are essential for securing communication channels.
+AI will take over my job in the future.
+Cloud computing allows scalable and flexible resource management.
+Ethical hacking plays a key role in identifying vulnerabilities in systems.
+Strong authentication mechanisms are necessary to prevent unauthorized access.
+Zero-day vulnerabilities are dangerous because they are unknown to developers.
+Phishing attacks trick users into revealing confidential information.
+Firewalls act as a barrier between trusted and untrusted networks.
+Blockchain technology provides decentralized and secure data storage.
+Malware can compromise systems and steal sensitive data.
